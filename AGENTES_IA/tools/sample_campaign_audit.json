@@ -1,0 +1,73 @@
+{
+  "campaign_name": "Demo Auditoría Multiformato — Publicidad Olimpia",
+  "color_pairs": [
+    {
+      "role": "titular_primario",
+      "fg": "#176B58",
+      "bg": "#FFFFFF",
+      "is_large_text": false,
+      "declared_cmyk": { "c": 87, "m": 30, "y": 63, "k": 22 },
+      "substrate": "coated",
+      "font_pt": 18
+    },
+    {
+      "role": "acento_texto_pequeno",
+      "fg": "#D97706",
+      "bg": "#FFFFFF",
+      "is_large_text": false,
+      "declared_cmyk": { "c": 10, "m": 60, "y": 100, "k": 5 },
+      "substrate": "coated",
+      "font_pt": 11
+    },
+    {
+      "role": "badge_neon_estrés",
+      "fg": "#00E5A0",
+      "bg": "#FFFFFF",
+      "is_large_text": false,
+      "substrate": "coated"
+    }
+  ],
+  "print_specs": [
+    {
+      "name": "volante_a4_correcto",
+      "width_mm": 210,
+      "height_mm": 297,
+      "dpi": 300,
+      "color_mode": "CMYK",
+      "bleed_mm": 3.0,
+      "safe_margin_mm": 8.0,
+      "large_format": false,
+      "fonts_outlined_or_embedded": true
+    },
+    {
+      "name": "lona_3x1m_con_trampas",
+      "width_mm": 3000,
+      "height_mm": 1000,
+      "dpi": 300,
+      "color_mode": "CMYK",
+      "bleed_mm": 0.0,
+      "safe_margin_mm": 30.0,
+      "large_format": true,
+      "viewing_distance_m": 15.0,
+      "cap_height_mm": 60.0,
+      "has_grommets_or_hem": true,
+      "hem_mm": 0.0,
+      "fast_traffic": false,
+      "fonts_outlined_or_embedded": true
+    }
+  ],
+  "digital_layouts": [
+    {
+      "name": "reel_lanzamiento_9_16",
+      "platform": "reels_9_16",
+      "width_px": 1080,
+      "height_px": 1920,
+      "hierarchy_levels": 3,
+      "competing_text_blocks": 4,
+      "boxes": [
+        { "label": "Titular", "x": 100, "y": 320, "w": 780, "h": 220 },
+        { "label": "CTA_en_zona_muerta", "x": 820, "y": 1520, "w": 220, "h": 110 }
+      ]
+    }
+  ]
+}
